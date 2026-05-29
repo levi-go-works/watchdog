@@ -1,0 +1,18 @@
+# 日志配置
+[log]
+level = "info"              # 日志级别: debug, info, warn, error
+max_size = 100              # 单个日志文件最大大小(MB)
+max_backups = 3             # 保留的旧日志文件数量
+max_age = 7                 # 日志文件保留天数
+compress = true             # 是否压缩旧日志文件
+console = true              # 是否输出到控制台
+show_caller = true          # 是否显示调用者信息
+show_stack = true           # 是否显示错误堆栈信息
+
+# 监控的程序配置
+[[programs]]
+name = "kafka-consumer"
+path = "D:\\work\\c#_work\\ai_works\\go_works\\kafka-consumer.exe"
+args = ["--config", "config.json"]
+workdir = "D:\\work\\c#_work\\ai_works\\go_works\\"
+auto_restart = true
